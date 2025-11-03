@@ -61,13 +61,13 @@
 --   updated_At DATE
 -- );
 
-CREATE TABLE product_diskon (
-  id SERIAL PRIMARY KEY,
-  productId INT,
-  diskonId INT,
-  created_At DATE,
-  updated_At DATE
-);
+-- CREATE TABLE product_diskon (
+--   id SERIAL PRIMARY KEY,
+--   productId INT,
+--   diskonId INT,
+--   created_At DATE,
+--   updated_At DATE
+-- );
 
 CREATE TABLE orderItems (
   id SERIAL PRIMARY KEY,
@@ -130,9 +130,9 @@ ALTER TABLE delivery ADD FOREIGN KEY (orderId) REFERENCES orders (id);
 
 ALTER TABLE product ADD FOREIGN KEY (category_productId) REFERENCES category_product (id);
 
-ALTER TABLE product_diskon ADD FOREIGN KEY (productId) REFERENCES product (id);
+-- ALTER TABLE product_diskon ADD FOREIGN KEY (productId) REFERENCES product (id);
 
-ALTER TABLE product_diskon ADD FOREIGN KEY (diskonId) REFERENCES diskon (id);
+-- ALTER TABLE product_diskon ADD FOREIGN KEY (diskonId) REFERENCES diskon (id);
 
 ALTER TABLE tax ADD FOREIGN KEY (orderId) REFERENCES orders (id);
 INSERT INTO profile (pic, phone, address) VALUES

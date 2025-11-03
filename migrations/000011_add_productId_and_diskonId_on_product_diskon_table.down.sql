@@ -1,0 +1,1 @@
+ALTER TABLE product_diskon DROP COLUMN productId, DROP COLUMN diskonId;
