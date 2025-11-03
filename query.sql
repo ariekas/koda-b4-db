@@ -89,14 +89,14 @@
 --   updated_At DATE
 -- );
 
-CREATE TABLE tax (
-  id SERIAL PRIMARY KEY,
-  orderId INT,
-  name VARCHAR(50),
-  tax DECIMAL(10,2),
-  created_At DATE,
-  updated_At DATE
-);
+-- CREATE TABLE tax (
+--   id SERIAL PRIMARY KEY,
+--   orderId INT,
+--   name VARCHAR(50),
+--   tax DECIMAL(10,2),
+--   created_At DATE,
+--   updated_At DATE
+-- );
 
 CREATE TABLE delivery (
   id SERIAL PRIMARY KEY,
@@ -120,7 +120,7 @@ CREATE TABLE category_product (
 
 -- ALTER TABLE orderItems ADD FOREIGN KEY (orderId) REFERENCES orders (id);
 
-ALTER TABLE orders ADD FOREIGN KEY (userId) REFERENCES users (id);
+-- ALTER TABLE orders ADD FOREIGN KEY (userId) REFERENCES users (id);
 
 -- ALTER TABLE orderItems ADD FOREIGN KEY (productId) REFERENCES product (id);
 
