@@ -1,0 +1,1 @@
+ALTER TABLE tax DROP COLUMN orderId;

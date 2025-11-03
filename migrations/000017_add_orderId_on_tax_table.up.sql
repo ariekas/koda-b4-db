@@ -1,0 +1,1 @@
+ALTER TABLE tax ADD FOREIGN KEY (orderId) REFERENCES orders (id);

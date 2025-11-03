@@ -134,7 +134,7 @@ ALTER TABLE product ADD FOREIGN KEY (category_productId) REFERENCES category_pro
 
 -- ALTER TABLE product_diskon ADD FOREIGN KEY (diskonId) REFERENCES diskon (id);
 
-ALTER TABLE tax ADD FOREIGN KEY (orderId) REFERENCES orders (id);
+-- ALTER TABLE tax ADD FOREIGN KEY (orderId) REFERENCES orders (id);
 INSERT INTO profile (pic, phone, address) VALUES
 ('https://www.freepik.com/free-photo/content-confident-handsome-asian-businessman-looking-camera_3583387.htm#fromView=search&page=1&position=35&uuid=35d27d26-4d28-44e0-8b25-e449b1cca535&query=person', '081234567890', 'Jl. Sudirman No. 123, Jakarta'),
 ('https://www.freepik.com/free-photo/content-confident-handsome-asian-businessman-looking-camera_3583387.htm#fromView=search&page=1&position=35&uuid=35d27d26-4d28-44e0-8b25-e449b1cca535&query=person', '081234567891', 'Jl. Gatot Subroto No. 45, Bandung'),
