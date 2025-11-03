@@ -98,14 +98,14 @@
 --   updated_At DATE
 -- );
 
-CREATE TABLE delivery (
-  id SERIAL PRIMARY KEY,
-  orderId INT,
-  type VARCHAR(50),
-  fee DECIMAL(10,2),
-  created_At DATE,
-  updated_At DATE
-);
+-- CREATE TABLE delivery (
+--   id SERIAL PRIMARY KEY,
+--   orderId INT,
+--   type VARCHAR(50),
+--   fee DECIMAL(10,2),
+--   created_At DATE,
+--   updated_At DATE
+-- );
 
 CREATE TABLE category_product (
   id SERIAL PRIMARY KEY,
