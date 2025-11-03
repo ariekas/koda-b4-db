@@ -107,10 +107,10 @@
 --   updated_At DATE
 -- );
 
-CREATE TABLE category_product (
-  id SERIAL PRIMARY KEY,
-  name VARCHAR(100)
-);
+-- CREATE TABLE category_product (
+--   id SERIAL PRIMARY KEY,
+--   name VARCHAR(100)
+-- );
 
 -- ALTER TABLE rating ADD FOREIGN KEY (productId) REFERENCES product (id);
 
