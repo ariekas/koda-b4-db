@@ -128,7 +128,7 @@
 
 -- ALTER TABLE users ADD FOREIGN KEY (profileId) REFERENCES profile (id);
 
-ALTER TABLE product ADD FOREIGN KEY (category_productId) REFERENCES category_product (id);
+-- ALTER TABLE product ADD FOREIGN KEY (category_productId) REFERENCES category_product (id);
 
 -- ALTER TABLE product_diskon ADD FOREIGN KEY (productId) REFERENCES product (id);
 

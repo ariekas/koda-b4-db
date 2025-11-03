@@ -1,0 +1,1 @@
+ALTER TABLE product ADD FOREIGN KEY (category_productId) REFERENCES category_product (id);
