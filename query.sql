@@ -124,7 +124,7 @@ CREATE TABLE category_product (
 
 -- ALTER TABLE orderItems ADD FOREIGN KEY (productId) REFERENCES product (id);
 
-ALTER TABLE delivery ADD FOREIGN KEY (orderId) REFERENCES orders (id);
+-- ALTER TABLE delivery ADD FOREIGN KEY (orderId) REFERENCES orders (id);
 
 -- ALTER TABLE users ADD FOREIGN KEY (profileId) REFERENCES profile (id);
 
