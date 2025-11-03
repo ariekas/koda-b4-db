@@ -41,14 +41,14 @@
 --   updated_At DATE
 -- );
 
-CREATE TABLE rating (
-  id SERIAL PRIMARY KEY,
-  userId INT,
-  productId INT,
-  rating INT,
-  created_At DATE,
-  updated_At DATE
-);
+-- CREATE TABLE rating (
+--   id SERIAL PRIMARY KEY,
+--   userId INT,
+--   productId INT,
+--   rating INT,
+--   created_At DATE,
+--   updated_At DATE
+-- );
 
 CREATE TABLE diskon (
   id SERIAL PRIMARY KEY,
@@ -112,9 +112,9 @@ CREATE TABLE category_product (
   name VARCHAR(100)
 );
 
-ALTER TABLE rating ADD FOREIGN KEY (productId) REFERENCES product (id);
+-- ALTER TABLE rating ADD FOREIGN KEY (productId) REFERENCES product (id);
 
-ALTER TABLE rating ADD FOREIGN KEY (userId) REFERENCES users (id);
+-- ALTER TABLE rating ADD FOREIGN KEY (userId) REFERENCES users (id);
 
 -- ALTER TABLE imageProduct ADD FOREIGN KEY (productId) REFERENCES product (id);
 

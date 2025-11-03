@@ -1,0 +1,1 @@
+ALTER TABLE rating DROP COLUMN productId, DROP COLUMN userId;
