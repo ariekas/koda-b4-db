@@ -69,25 +69,25 @@
 --   updated_At DATE
 -- );
 
-CREATE TABLE orderItems (
-  id SERIAL PRIMARY KEY,
-  productId INT,
-  quantity INT,
-  subtotal DECIMAL(10,2),
-  orderId int,
-  created_At DATE,
-  updated_At DATE
-);
+-- CREATE TABLE orderItems (
+--   id SERIAL PRIMARY KEY,
+--   productId INT,
+--   quantity INT,
+--   subtotal DECIMAL(10,2),
+--   orderId int,
+--   created_At DATE,
+--   updated_At DATE
+-- );
 
-CREATE TABLE orders (
-  id SERIAL PRIMARY KEY,
-  userId INT,
-  paymentMethod VARCHAR(50),
-  status VARCHAR(50),
-  total DECIMAL(10,2),
-  created_At DATE,
-  updated_At DATE
-);
+-- CREATE TABLE orders (
+--   id SERIAL PRIMARY KEY,
+--   userId INT,
+--   paymentMethod VARCHAR(50),
+--   status VARCHAR(50),
+--   total DECIMAL(10,2),
+--   created_At DATE,
+--   updated_At DATE
+-- );
 
 CREATE TABLE tax (
   id SERIAL PRIMARY KEY,
@@ -118,11 +118,11 @@ CREATE TABLE category_product (
 
 -- ALTER TABLE imageProduct ADD FOREIGN KEY (productId) REFERENCES product (id);
 
-ALTER TABLE orderItems ADD FOREIGN KEY (orderId) REFERENCES orders (id);
+-- ALTER TABLE orderItems ADD FOREIGN KEY (orderId) REFERENCES orders (id);
 
 ALTER TABLE orders ADD FOREIGN KEY (userId) REFERENCES users (id);
 
-ALTER TABLE orderItems ADD FOREIGN KEY (productId) REFERENCES product (id);
+-- ALTER TABLE orderItems ADD FOREIGN KEY (productId) REFERENCES product (id);
 
 ALTER TABLE delivery ADD FOREIGN KEY (orderId) REFERENCES orders (id);
 
